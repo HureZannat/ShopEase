@@ -77,13 +77,18 @@ The SQL database schema is included in this repository.
 4. Build the solution.
 5. Run the project.
 
+## ## Screenshots
+
+All project screenshots are available here:
+
 ## Screenshots
 
-Project screenshots will be added here.
+All project screenshots are available here:
+https://github.com/HureZannat/ShopEase/tree/main/screenshots
 
 ## Demonstration Video
 
-Video link: To be added.
+Video link: https://drive.google.com/file/d/1NIa-g-Dan2dD_ZfU1vfPKu4JjU1Z-yjZ/view?usp=sharing
 
 ## Developed For
 
